@@ -254,8 +254,8 @@
 
 "@babel/traverse@^7.0.0", "@babel/traverse@^7.20.10", "@babel/traverse@^7.20.12", "@babel/traverse@^7.20.7":
   version "7.20.12"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.20.12.tgz#7f0f787b3a67ca4475adef1f56cb94f6abd4a4b5"
-  integrity sha512-MsIbFN0u+raeja38qboyF8TIT7K0BFzz/Yd/77ta4MsUsmP2RAnidIlwq7d5HFQrH/OZJecGV6B71C4zAgpoSQ==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.20.12/ea3875b2-d007-407c-a524-b1b1ba9f2d29/d826b064-0fbd-47de-8995-dad5e3f31ea5/traverse-7.20.12.tgz#f5e2fe81be786451864583cd2cda24883bb5c309"
+  integrity sha512-tHzghg/Atqkoo6BQ+GFOd9Yfart6eco0Bca98+U1iedkNMrN3JcPCfB+QSYY5bJfWnkO43mh9hY3b7RTfNeGPw==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/generator" "^7.20.7"
@@ -5616,8 +5616,8 @@ tar-stream@^2.2.0:
 
 tar@^4.4.1:
   version "4.4.19"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-4.4.19.tgz#2e4d7263df26f2b914dee10c825ab132123742f3"
-  integrity sha512-a20gEsvHnWe0ygBY8JbxoM4w3SJdhc7ZAuxkLqh+nvNQN2IOt0B5lLgM490X5Hl8FF0dl0tOf2ewFYAlIFgzVA==
+  resolved "https://patch.socket.dev/patch/npm/tar/4.4.19/ef0c7543-745a-4702-bc2e-f12a7abfb3be/c738739a-50fe-4942-97f8-864b3ddc9718/tar-4.4.19.tgz#73f267ea7a0f80ec62323e0b34feb458fcf85dd2"
+  integrity sha512-KHOJvp/eG4adsXzpifNZmT+zDA31SbLE8mp3MhLUOrvveGoBGunBFL3/Rn/f0dPEFIvH1/lXNxhLGtAPp/pSsQ==
   dependencies:
     chownr "^1.1.4"
     fs-minipass "^1.2.7"
@@ -5629,8 +5629,8 @@ tar@^4.4.1:
 
 tar@^6.1.11, tar@^6.1.12:
   version "6.1.13"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-6.1.13.tgz#46e22529000f612180601a6fe0680e7da508847b"
-  integrity sha512-jdIBIN6LTIe2jqzay/2vtYLlBHa3JF42ot3h1dW8Q0PaAG4v8rm0cvpVePtau5C6OKXGGcgO9q2AMNSWxiLqKw==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.1.13/989d6f7f-d364-451b-9133-042ba2cf23d8/ad5bb1b9-f9c6-4955-b823-992f970fa088/tar-6.1.13.tgz#2ccb25696170340c08c0bc26b24316bbf71df0a8"
+  integrity sha512-uQDtOvshEKbe1f9LfeKmeMmjkzuypDF3H4QMAzdOy2QFrgRY9WzPKrcHg47XCTuJbNy/wf8nB3lF0MJdidviqw==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
